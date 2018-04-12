@@ -1,0 +1,1 @@
+Greeting service api project to demo continuous integration
